@@ -1,6 +1,8 @@
 # compute_fars
 Factor-Augmented Quantile Regressions (FARS) Use compute_fars With (In) R Software
 
+https://www.youtube.com/watch?v=a3tynwXBNg8
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
